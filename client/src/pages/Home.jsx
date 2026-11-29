@@ -99,7 +99,6 @@ function FeatureArticle({ feature }) {
     >
       <div className="home-feature-image-wrap">
         <img src={feature.image} alt={feature.alt} />
-        <span className="home-feature-number">{feature.number}</span>
       </div>
 
       <div
@@ -162,11 +161,6 @@ function Home() {
             alt="Freshly prepared food for an enjoyable meal"
             className="home-hero-image"
           />
-
-          <div className="home-image-caption">
-            <span>GOOD FOOD, LESS FUSS</span>
-            <span>01 / 05</span>
-          </div>
         </div>
       </section>
 
