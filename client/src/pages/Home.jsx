@@ -127,20 +127,20 @@ function Home() {
     <main className="home-page">
       <section className="home-hero">
         <div className="home-hero-copy">
-          <p className="eyebrow">A MORE CONSIDERED WAY TO COOK</p>
-
           <h1 className="home-title-animation">
             Meal-Navi<span>.</span>
           </h1>
 
-          <p className="home-hero-subtitle home-subtitle-animation">
-            Thoughtful meal planning, made simple.
+          <p
+            className="home-hero-subtitle home-subtitle-animation"
+            style={{ fontStyle: "normal" }}
+          >
+            Plan your week’s meals and shopping list.
           </p>
 
           <p className="home-hero-description">
-            Plan your week, organise your shopping, and make more room for the
-            meals you love. Everything you need for easier mealtimes, all in one
-            place.
+            Choose breakfast, lunch and dinner, save your favourite recipes and
+            keep your shopping list in one place.
           </p>
 
           <div className="home-hero-actions">
@@ -151,8 +151,6 @@ function Home() {
               Get started <span aria-hidden="true">↗︎</span>
             </Link>
           </div>
-
-          <p className="home-hero-note">PLAN THOUGHTFULLY. COOK HAPPILY.</p>
         </div>
 
         <div className="home-hero-image-wrap">
