@@ -128,6 +128,7 @@ function Home() {
       <style>{`
         .home-page .home-hero .home-hero-subtitle {
           font-style: normal !important;
+          font-family: Georgia, serif !important;
         }
       `}</style>
 
