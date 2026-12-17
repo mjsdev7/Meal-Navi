@@ -125,6 +125,12 @@ function FeatureArticle({ feature }) {
 function Home() {
   return (
     <main className="home-page">
+      <style>{`
+        .home-page .home-hero .home-hero-subtitle {
+          font-style: normal !important;
+        }
+      `}</style>
+
       <section className="home-hero">
         <div className="home-hero-copy">
           <h1 className="home-title-animation">
